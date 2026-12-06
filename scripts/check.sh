@@ -6,8 +6,11 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 lint() {
-    uvx ruff check --no-cache .
-    uvx ruff format --check --no-cache .
+    # set -e greift in Funktionen links von „||“ nicht: Exit-Codes selbst sammeln.
+    local s=0
+    uvx ruff check --no-cache . || s=1
+    uvx ruff format --check --no-cache . || s=1
+    return "$s"
 }
 
 test_() {
