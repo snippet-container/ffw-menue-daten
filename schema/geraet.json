@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "geraet.json",
+  "title": "Gerät",
+  "description": "Das Gerät (Kombidämpfer): Einschübe, Betriebsarten, Zeiten und Behälterarten.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "einschuebe",
+    "betriebsarten",
+    "levelcontrol_timer",
+    "vorheizzeit",
+    "umstellzeit",
+    "anrichtzeit",
+    "warmhalten_max",
+    "regenerieren",
+    "tropfschale",
+    "behaelter"
+  ],
+  "properties": {
+    "name": {"type": "string", "description": "Name des Geräts"},
+    "einschuebe": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Anzahl der Einschübe des Geräts"
+    },
+    "betriebsarten": {
+      "type": "object",
+      "description": "Zulässiger Temperaturbereich (°C, von–bis) je Betriebsart",
+      "additionalProperties": false,
+      "required": ["dampf", "heissluft", "kombi"],
+      "properties": {
+        "dampf": {"$ref": "#/$defs/bereich"},
+        "heissluft": {"$ref": "#/$defs/bereich"},
+        "kombi": {"$ref": "#/$defs/bereich"}
+      }
+    },
+    "levelcontrol_timer": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "So viele Garzeiten gleichzeitig (LevelControl)"
+    },
+    "vorheizzeit": {"type": "integer", "minimum": 0, "description": "Minuten"},
+    "umstellzeit": {"type": "integer", "minimum": 0, "description": "Minuten"},
+    "anrichtzeit": {"type": "integer", "minimum": 0, "description": "Minuten"},
+    "warmhalten_max": {"type": "integer", "minimum": 0, "description": "Minuten"},
+    "regenerieren": {
+      "type": "object",
+      "description": "Standard für Regenerieren, wenn die Komponente nichts angibt",
+      "additionalProperties": false,
+      "required": ["garklima", "zeit"],
+      "properties": {
+        "garklima": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["betriebsart", "temperatur"],
+          "properties": {
+            "betriebsart": {"enum": ["dampf", "kombi", "heissluft"]},
+            "temperatur": {"$ref": "#/$defs/bereich"}
+          }
+        },
+        "zeit": {"$ref": "#/$defs/bereich"}
+      }
+    },
+    "tropfschale": {"$ref": "#/$defs/behaelterart"},
+    "behaelter": {
+      "type": "object",
+      "description": "Behälterarten; der Schlüssel ist die Behälterart (id)",
+      "minProperties": 1,
+      "propertyNames": {"pattern": "^[a-z0-9_]+$"},
+      "additionalProperties": {"$ref": "#/$defs/behaelterart"}
+    }
+  },
+  "$defs": {
+    "bereich": {
+      "type": "array",
+      "description": "Bereich [von, bis]",
+      "items": {"type": "integer", "minimum": 0},
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "behaelterart": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "einschuebe"],
+      "properties": {
+        "name": {"type": "string"},
+        "einschuebe": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Belegte Einschübe"
+        }
+      }
+    }
+  }
+}

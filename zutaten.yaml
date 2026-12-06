@@ -1,0 +1,14 @@
+# Kategorien und alle Zutaten. Neue Zutat zuerst hier eintragen,
+# dann in der Komponente verwenden.
+kategorien:
+  - {id: fleisch, name: Fleisch und Wurst}
+  - {id: beilagen, name: "Kartoffeln, Nudeln, Reis"}
+zutaten:
+  - id: haehnchenkeulen
+    name: Hähnchenkeulen
+    kategorie: fleisch
+    lager_artikel: null
+  - id: kartoffeln
+    name: Kartoffeln
+    kategorie: beilagen
+    lager_artikel: null

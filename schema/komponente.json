@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "komponente.json",
+  "title": "Komponente",
+  "description": "Eine Komponente (Datei komponenten/<id>.yaml). Genau eine von drei Formen: eine Phase (garklima und garzeit), mehrere Phasen (phasen) oder ohne Kombidämpfer.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "rolle", "zutaten", "warmhaltbar"],
+  "properties": {
+    "id": {"$ref": "#/$defs/id"},
+    "name": {"type": "string"},
+    "rolle": {"enum": ["hauptgericht", "beilage", "gemuese", "sosse", "extra"]},
+    "zutaten": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["zutat", "menge_pro_person", "einheit"],
+        "properties": {
+          "zutat": {"$ref": "#/$defs/id"},
+          "menge_pro_person": {"type": "number", "exclusiveMinimum": 0},
+          "einheit": {"enum": ["g", "ml", "stueck"]}
+        }
+      }
+    },
+    "garklima": {"$ref": "#/$defs/garklima"},
+    "garzeit": {"$ref": "#/$defs/bereich"},
+    "phasen": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "garklima", "garzeit"],
+        "properties": {
+          "name": {"type": "string"},
+          "garklima": {"$ref": "#/$defs/garklima"},
+          "garzeit": {"$ref": "#/$defs/bereich"}
+        }
+      }
+    },
+    "ohne_kombidaempfer": {"type": "boolean", "default": false},
+    "behaelter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["art", "kapazitaet"],
+      "properties": {
+        "art": {"$ref": "#/$defs/id"},
+        "kapazitaet": {"type": "number", "exclusiveMinimum": 0}
+      }
+    },
+    "tropft": {"type": "boolean", "default": false},
+    "kerntemperatur": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 100,
+      "default": null
+    },
+    "ruhezeit": {"type": "integer", "minimum": 0, "default": 0},
+    "warmhaltbar": {"type": "boolean"},
+    "vorgaren_moeglich": {"type": "boolean", "default": false},
+    "regenerieren": {
+      "type": ["object", "null"],
+      "default": null,
+      "additionalProperties": false,
+      "required": ["temperatur", "zeit"],
+      "properties": {
+        "temperatur": {"$ref": "#/$defs/bereich"},
+        "zeit": {"$ref": "#/$defs/bereich"}
+      }
+    },
+    "passt_zu": {
+      "type": "array",
+      "default": [],
+      "items": {"$ref": "#/$defs/id"}
+    },
+    "hinweise": {
+      "type": "array",
+      "default": [],
+      "items": {"type": "string"}
+    }
+  },
+  "oneOf": [
+    {
+      "title": "Eine Phase",
+      "required": ["garklima", "garzeit", "behaelter"],
+      "properties": {
+        "phasen": false,
+        "ohne_kombidaempfer": {"const": false}
+      }
+    },
+    {
+      "title": "Mehrere Phasen",
+      "required": ["phasen", "behaelter"],
+      "properties": {
+        "garklima": false,
+        "garzeit": false,
+        "ohne_kombidaempfer": {"const": false}
+      }
+    },
+    {
+      "title": "Ohne Kombidämpfer",
+      "required": ["ohne_kombidaempfer"],
+      "properties": {
+        "ohne_kombidaempfer": {"const": true},
+        "garklima": false,
+        "garzeit": false,
+        "phasen": false,
+        "behaelter": false
+      }
+    }
+  ],
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+    "bereich": {
+      "type": "array",
+      "description": "Bereich [von, bis]",
+      "items": {"type": "integer", "minimum": 0},
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "garklima": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["betriebsart", "temperatur"],
+      "properties": {
+        "betriebsart": {"enum": ["dampf", "kombi", "heissluft"]},
+        "temperatur": {"$ref": "#/$defs/bereich"},
+        "feuchte": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "maximum": 100,
+          "default": null
+        }
+      }
+    }
+  }
+}
