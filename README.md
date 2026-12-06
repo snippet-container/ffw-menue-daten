@@ -73,12 +73,12 @@ hinweise:                       # optional
 | `id` | ja | Kleinbuchstaben, Ziffern, Unterstrich; gleich wie der Dateiname |
 | `name` | ja | Anzeigename |
 | `rolle` | ja | `hauptgericht`, `beilage`, `gemuese`, `sosse` oder `extra` |
-| `zutaten` | ja | mindestens eine Zutat: `zutat` (id aus `zutaten.yaml`), `menge_pro_person` (Zahl größer 0, auch 1.5), `einheit` (`g`, `ml`, `stueck`) |
+| `zutaten` | ja | mindestens eine Zutat: `zutat` (id aus `zutaten.yaml`), `menge_pro_person` (Zahl größer 0, höchstens 100000, auch 1.5), `einheit` (`g`, `ml`, `stueck`) |
 | `garklima` | Form 1 | `betriebsart` (`dampf`, `kombi`, `heissluft`), `temperatur` `[von, bis]` in °C, optional `feuchte` (0–100 oder `null`) |
 | `garzeit` | Form 1 | `[von, bis]` in Minuten |
 | `phasen` | Form 2 | Liste mit mindestens zwei Phasen `{name, garklima, garzeit}` |
 | `ohne_kombidaempfer` | Form 3 | `true`, wenn die Komponente nicht im Kombidämpfer zubereitet wird |
-| `behaelter` | Form 1 und 2 | `art` (Behälterart aus `geraet.yaml`), `kapazitaet` (Zahl größer 0, in der Einheit der Hauptzutat (die erste Zutat in `zutaten`) je Behälter) |
+| `behaelter` | Form 1 und 2 | `art` (Behälterart aus `geraet.yaml`), `kapazitaet` (Zahl größer 0, höchstens 100000, in der Einheit der Hauptzutat (die erste Zutat in `zutaten`) je Behälter) |
 | `tropft` | nein | `true`/`false`, Standard `false` |
 | `kerntemperatur` | nein | ganze Zahl 0–100 in °C oder `null`, Standard `null` |
 | `ruhezeit` | nein | Minuten, Standard `0` |
