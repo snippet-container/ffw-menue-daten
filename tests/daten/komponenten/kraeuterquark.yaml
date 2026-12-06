@@ -1,0 +1,11 @@
+id: kraeuterquark
+name: Kräuterquark
+rolle: sosse
+zutaten:
+  - zutat: quark
+    menge_pro_person: 50
+    einheit: g
+ohne_kombidaempfer: true
+warmhaltbar: false
+hinweise:
+  - Kräuter unterrühren, kalt stellen

@@ -1,0 +1,27 @@
+id: krustenbraten
+name: Krustenbraten
+rolle: hauptgericht
+zutaten:
+  - zutat: schweinebauch
+    menge_pro_person: 250
+    einheit: g
+phasen:
+  - name: Garen
+    garklima:
+      betriebsart: kombi
+      temperatur: [160, 160]
+    garzeit: [120, 150]
+  - name: Kruste
+    garklima:
+      betriebsart: heissluft
+      temperatur: [230, 230]
+    garzeit: [15, 20]
+behaelter:
+  art: gn65
+  kapazitaet: 4000
+ruhezeit: 30
+warmhaltbar: true
+vorgaren_moeglich: true
+regenerieren:
+  temperatur: [120, 130]
+  zeit: [30, 40]

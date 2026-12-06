@@ -1,0 +1,23 @@
+name: Rational SelfCooking Center SCC 101
+einschuebe: 10
+betriebsarten:
+  dampf: [30, 130]
+  heissluft: [30, 300]
+  kombi: [30, 300]
+levelcontrol_timer: 3
+vorheizzeit: 10
+umstellzeit: 5
+anrichtzeit: 10
+warmhalten_max: 120
+regenerieren:
+  garklima: {betriebsart: kombi, temperatur: [120, 130]}
+  zeit: [30, 40]
+tropfschale: {name: Tropfschale (GN 1/1 ungelocht), einschuebe: 1}
+behaelter:
+  gn65: {name: GN 1/1 65 mm ungelocht, einschuebe: 1}
+  gn65_gelocht: {name: GN 1/1 65 mm gelocht, einschuebe: 1}
+  gn100: {name: GN 1/1 100 mm ungelocht, einschuebe: 2}
+  gn150: {name: GN 1/1 150 mm ungelocht, einschuebe: 3}
+  rost: {name: Rost, einschuebe: 1}
+  blech: {name: Grillblech, einschuebe: 1}
+  korb: {name: Frittierkorb, einschuebe: 1}
