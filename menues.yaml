@@ -1,8 +1,50 @@
 # Fertige Menüs als Abkürzung zur Planung.
 menues:
   - id: haehnchenkeulen_rosmarinkartoffeln
-    name: Hähnchenkeulen, Rosmarinkartoffeln
+    name: Hähnchenkeulen, Rosmarinkartoffeln, Ofengemüse
     hauptgericht: haehnchenkeulen
-    komponenten: [rosmarinkartoffeln]
+    komponenten: [rosmarinkartoffeln, ofengemuese, kraeuterquark]
     vortag: []
-    hinweis: Alles Kombi 190 °C, Gesamtzeit ca. 45 min.
+    hinweis: Alles Kombi 190 °C, Gesamtzeit ca. 45 min. Dazu Kräuterquark.
+  - id: schnitzel_pommes
+    name: Schnitzel mit Pommes und Jägersoße
+    hauptgericht: schnitzel
+    komponenten: [pommes, jaegersosse]
+    vortag: []
+    hinweis: Soße vorher im Dampf erhitzen und warmhalten. Pommes nicht warmhalten, sofort ausgeben.
+  - id: leberkaese_bratkartoffeln
+    name: Leberkäse, Bratkartoffeln, Spiegelei
+    hauptgericht: leberkaese
+    komponenten: [bratkartoffeln, spiegelei]
+    vortag: []
+    hinweis: Alles Kombi 180 °C, Gesamtzeit ca. 45 min. Pellkartoffeln am Vortag im Dampf garen.
+  - id: kasseler_sauerkraut
+    name: Kasseler, Sauerkraut, Kartoffelpüree
+    hauptgericht: kasseler
+    komponenten: [sauerkraut, kartoffelpueree]
+    vortag: []
+    hinweis: Alles Dampf 100 °C, Gesamtzeit ca. 35 min.
+  - id: gruene_sosse_eier
+    name: Grüne Soße mit Eiern und Salzkartoffeln
+    hauptgericht: eier
+    komponenten: [salzkartoffeln, gruene_sosse]
+    vortag: []
+    hinweis: Alles Dampf 100 °C, Gesamtzeit ca. 35 min. Eier abschrecken, Soße kalt dazu.
+  - id: krustenbraten_kloesse
+    name: Krustenbraten, Klöße, Rotkohl
+    hauptgericht: krustenbraten
+    komponenten: [kartoffelkloesse, rotkohl, bratensosse]
+    vortag: []
+    hinweis: Klimawechsel in der Ruhezeit, Gesamtzeit ca. 3,5 h. Aus dem Bratensatz die Soße ziehen.
+  - id: hackbraten_pueree
+    name: Hackbraten, Kartoffelpüree, Erbsen-Möhren
+    hauptgericht: hackbraten
+    komponenten: [kartoffelpueree, erbsen_moehren_butter]
+    vortag: []
+    hinweis: Erst Dampf, dann Kombi, Gesamtzeit ca. 2 h.
+  - id: gulasch_spaetzle
+    name: Gulasch mit Spätzle oder Nudeln
+    hauptgericht: gulasch
+    komponenten: [spaetzle, gurkensalat]
+    vortag: [gulasch]
+    hinweis: Gulasch am Vortag garen, am Abend nur regenerieren. Statt Spätzle gehen Nudeln aus dem Topf.
