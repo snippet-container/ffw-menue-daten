@@ -1,0 +1,24 @@
+id: rosmarinkartoffeln
+name: Rosmarinkartoffeln
+rolle: beilage
+zutaten:
+  - zutat: kartoffeln
+    menge_pro_person: 300
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [180, 200]
+  feuchte: null
+garzeit: [25, 35]
+behaelter:
+  art: blech
+  kapazitaet: 3000
+tropft: false
+kerntemperatur: null
+ruhezeit: 0
+warmhaltbar: true
+vorgaren_moeglich: false
+regenerieren: null
+passt_zu: [haehnchenkeulen]
+hinweise:
+  - roh, halbiert, mit Öl und Rosmarin

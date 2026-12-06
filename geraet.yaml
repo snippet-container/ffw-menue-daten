@@ -1,0 +1,24 @@
+# Das Gerät. Diese Werte gelten für alle Komponenten; sie stehen nicht im Code.
+name: Rational SelfCooking Center SCC 101
+einschuebe: 10
+betriebsarten:                 # zulässiger Temperaturbereich (°C) je Betriebsart
+  dampf: [30, 130]
+  heissluft: [30, 300]
+  kombi: [30, 300]
+levelcontrol_timer: 3          # so viele Garzeiten gleichzeitig
+vorheizzeit: 10                # Minuten
+umstellzeit: 5                 # Minuten
+anrichtzeit: 10                # Minuten
+warmhalten_max: 120            # Minuten
+regenerieren:                  # Standard, wenn die Komponente nichts angibt
+  garklima: {betriebsart: kombi, temperatur: [120, 130]}
+  zeit: [30, 40]
+tropfschale: {name: Tropfschale (GN 1/1 ungelocht), einschuebe: 1}
+behaelter:                     # Schlüssel = Behälterart
+  gn65: {name: GN 1/1 65 mm ungelocht, einschuebe: 1}
+  gn65_gelocht: {name: GN 1/1 65 mm gelocht, einschuebe: 1}
+  gn100: {name: GN 1/1 100 mm ungelocht, einschuebe: 2}
+  gn150: {name: GN 1/1 150 mm ungelocht, einschuebe: 3}
+  rost: {name: Rost, einschuebe: 1}
+  blech: {name: Grillblech, einschuebe: 1}
+  korb: {name: Frittierkorb, einschuebe: 1}

@@ -1,0 +1,17 @@
+id: haehnchenkeulen
+name: Hähnchenkeulen
+rolle: hauptgericht
+zutaten:
+  - zutat: haehnchenkeulen
+    menge_pro_person: 300
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [180, 200]
+garzeit: [35, 45]
+behaelter:
+  art: rost
+  kapazitaet: 2500
+tropft: true
+kerntemperatur: 85
+warmhaltbar: true

@@ -1,0 +1,12 @@
+menues:
+  - id: haehnchenkeulen_rosmarinkartoffeln
+    name: Hähnchenkeulen, Rosmarinkartoffeln
+    hauptgericht: haehnchenkeulen
+    komponenten: [rosmarinkartoffeln, kraeuterquark]
+    vortag: []
+    hinweis: Alles Kombi 190 °C
+  - id: krustenbraten_vortag
+    name: Krustenbraten, Rosmarinkartoffeln
+    hauptgericht: krustenbraten
+    komponenten: [rosmarinkartoffeln]
+    vortag: [krustenbraten]

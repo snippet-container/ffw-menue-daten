@@ -1,0 +1,8 @@
+# Fertige Menüs als Abkürzung zur Planung.
+menues:
+  - id: haehnchenkeulen_rosmarinkartoffeln
+    name: Hähnchenkeulen, Rosmarinkartoffeln
+    hauptgericht: haehnchenkeulen
+    komponenten: [rosmarinkartoffeln]
+    vortag: []
+    hinweis: Alles Kombi 190 °C, Gesamtzeit ca. 45 min.

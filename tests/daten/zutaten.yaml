@@ -1,0 +1,19 @@
+kategorien:
+  - {id: fleisch, name: Fleisch und Wurst}
+  - {id: beilagen, name: "Kartoffeln, Nudeln, Reis"}
+  - {id: milchprodukte, name: Milchprodukte}
+zutaten:
+  - id: haehnchenkeulen
+    name: Hähnchenkeulen
+    kategorie: fleisch
+    lager_artikel: Hähnchenkeulen TK
+  - id: kartoffeln
+    name: Kartoffeln
+    kategorie: beilagen
+    lager_artikel: null
+  - id: schweinebauch
+    name: Schweinebauch
+    kategorie: fleisch
+  - id: quark
+    name: Quark
+    kategorie: milchprodukte

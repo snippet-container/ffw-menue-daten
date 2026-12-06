@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "menues.json",
+  "title": "Fertige Menüs",
+  "description": "Fertige Menüs als Abkürzung zur Planung.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["menues"],
+  "properties": {
+    "menues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "hauptgericht", "komponenten"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string"},
+          "hauptgericht": {"$ref": "#/$defs/id"},
+          "komponenten": {
+            "type": "array",
+            "description": "Weitere Komponenten (ids); darf leer sein",
+            "items": {"$ref": "#/$defs/id"}
+          },
+          "vortag": {
+            "type": "array",
+            "default": [],
+            "description": "Komponenten, die am Vortag gegart werden",
+            "items": {"$ref": "#/$defs/id"}
+          },
+          "hinweis": {"type": ["string", "null"], "default": null}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9_]+$"}
+  }
+}
