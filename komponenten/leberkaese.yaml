@@ -1,0 +1,20 @@
+# Kombi, Hauptgericht
+id: leberkaese
+name: Leberkäse
+rolle: hauptgericht
+zutaten:
+  - zutat: leberkaese
+    menge_pro_person: 200
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [160, 180]
+garzeit: [30, 45]
+behaelter:
+  art: gn65
+  kapazitaet: 2000            # TODO prüfen
+kerntemperatur: 70
+warmhaltbar: true             # TODO prüfen
+passt_zu: [bratkartoffeln, spiegelei]
+hinweise:
+  - fertiger Laib, nur erwärmen

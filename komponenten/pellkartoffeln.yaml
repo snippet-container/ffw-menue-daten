@@ -1,0 +1,19 @@
+# Dampf 100 °C
+id: pellkartoffeln
+name: Pellkartoffeln
+rolle: beilage
+zutaten:
+  - zutat: kartoffeln
+    menge_pro_person: 300
+    einheit: g
+garklima:
+  betriebsart: dampf
+  temperatur: [100, 100]
+garzeit: [35, 45]
+behaelter:
+  art: gn65_gelocht
+  kapazitaet: 3000
+warmhaltbar: true             # TODO prüfen
+vorgaren_moeglich: true
+hinweise:
+  - mittelgroß; am Vortag garen für Bratkartoffeln

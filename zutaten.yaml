@@ -2,13 +2,221 @@
 # dann in der Komponente verwenden.
 kategorien:
   - {id: fleisch, name: Fleisch und Wurst}
+  - {id: fisch, name: Fisch}
+  - {id: eier_milch, name: Eier und Milchprodukte}
   - {id: beilagen, name: "Kartoffeln, Nudeln, Reis"}
+  - {id: gemuese, name: Gemüse und Salat}
+  - {id: fertig, name: "Fertiggerichte, Teig und Brot"}
+  - {id: vorrat, name: Soßen und Vorrat}
 zutaten:
+  # Fleisch und Wurst
   - id: haehnchenkeulen
     name: Hähnchenkeulen
     kategorie: fleisch
     lager_artikel: null
+  - id: haehnchen
+    name: Hähnchen, halbiert
+    kategorie: fleisch
+    lager_artikel: null
+  - id: hackfleisch
+    name: Hackfleisch, gemischt
+    kategorie: fleisch
+    lager_artikel: null
+  - id: leberkaese
+    name: Leberkäse (fertiger Laib)
+    kategorie: fleisch
+    lager_artikel: null
+  - id: schweinenacken
+    name: Schweinenacken
+    kategorie: fleisch
+    lager_artikel: null
+  - id: schweinebauch
+    name: Schweinebauch mit Schwarte
+    kategorie: fleisch
+    lager_artikel: null
+  - id: gulaschfleisch
+    name: Gulaschfleisch
+    kategorie: fleisch
+    lager_artikel: null
+  - id: rinderrouladen
+    name: Rinderrouladen
+    kategorie: fleisch
+    lager_artikel: null
+  - id: rinderbraten
+    name: Rinderbraten (Schmorstück)
+    kategorie: fleisch
+    lager_artikel: null
+  - id: schnitzel
+    name: Schnitzel, paniert (roh)
+    kategorie: fleisch
+    lager_artikel: null
+  - id: cordon_bleu
+    name: Cordon bleu (roh)
+    kategorie: fleisch
+    lager_artikel: null
+  - id: bratwurst
+    name: Bratwurst
+    kategorie: fleisch
+    lager_artikel: null
+  - id: chicken_wings
+    name: Chicken Wings
+    kategorie: fleisch
+    lager_artikel: null
+  - id: wuerstchen
+    name: Würstchen (Wiener, Bockwurst, Weißwurst)
+    kategorie: fleisch
+    lager_artikel: null
+  - id: kasseler
+    name: Kasseler-Scheiben, gegart
+    kategorie: fleisch
+    lager_artikel: null
+  - id: speck
+    name: Speckwürfel
+    kategorie: fleisch
+    lager_artikel: null
+  # Fisch
+  - id: fischfilet
+    name: Fischfilet (Lachs, Seelachs)
+    kategorie: fisch
+    lager_artikel: null
+  # Eier und Milchprodukte
+  - id: eier
+    name: Eier
+    kategorie: eier_milch
+    lager_artikel: null
+  - id: quark
+    name: Quark
+    kategorie: eier_milch
+    lager_artikel: null
+  - id: milch
+    name: Milch
+    kategorie: eier_milch
+    lager_artikel: null
+  - id: butter
+    name: Butter
+    kategorie: eier_milch
+    lager_artikel: null
+  - id: sahne
+    name: Sahne
+    kategorie: eier_milch
+    lager_artikel: null
+  - id: schmand
+    name: Schmand
+    kategorie: eier_milch
+    lager_artikel: null
+  - id: reibekaese
+    name: Reibekäse
+    kategorie: eier_milch
+    lager_artikel: null
+  # Kartoffeln, Nudeln, Reis
   - id: kartoffeln
     name: Kartoffeln
     kategorie: beilagen
+    lager_artikel: null
+  - id: reis
+    name: Reis (parboiled)
+    kategorie: beilagen
+    lager_artikel: null
+  - id: nudeln
+    name: Nudeln
+    kategorie: beilagen
+    lager_artikel: null
+  - id: spaetzle
+    name: Spätzle (Kühlregal)
+    kategorie: beilagen
+    lager_artikel: null
+  - id: kartoffelkloesse
+    name: Kartoffelklöße (Fertigteig)
+    kategorie: beilagen
+    lager_artikel: null
+  - id: semmelknoedel
+    name: Semmelknödel (fertig)
+    kategorie: beilagen
+    lager_artikel: null
+  - id: pommes
+    name: Pommes (TK)
+    kategorie: beilagen
+    lager_artikel: null
+  - id: kartoffelwedges
+    name: Kartoffelwedges (TK)
+    kategorie: beilagen
+    lager_artikel: null
+  - id: kroketten
+    name: Kroketten (TK)
+    kategorie: beilagen
+    lager_artikel: null
+  # Gemüse und Salat
+  - id: sauerkraut
+    name: Sauerkraut
+    kategorie: gemuese
+    lager_artikel: null
+  - id: rotkohl
+    name: Rotkohl (fertig)
+    kategorie: gemuese
+    lager_artikel: null
+  - id: moehren
+    name: Möhren
+    kategorie: gemuese
+    lager_artikel: null
+  - id: rosenkohl
+    name: Rosenkohl
+    kategorie: gemuese
+    lager_artikel: null
+  - id: gruene_bohnen
+    name: Grüne Bohnen
+    kategorie: gemuese
+    lager_artikel: null
+  - id: erbsen_moehren
+    name: Erbsen-Möhren (TK)
+    kategorie: gemuese
+    lager_artikel: null
+  - id: brokkoli
+    name: Brokkoli
+    kategorie: gemuese
+    lager_artikel: null
+  - id: blumenkohl
+    name: Blumenkohl
+    kategorie: gemuese
+    lager_artikel: null
+  - id: ofengemuese
+    name: Gemüse für Ofengemüse (Paprika, Zucchini, Zwiebel)
+    kategorie: gemuese
+    lager_artikel: null
+  - id: zwiebeln
+    name: Zwiebeln
+    kategorie: gemuese
+    lager_artikel: null
+  - id: champignons
+    name: Champignons
+    kategorie: gemuese
+    lager_artikel: null
+  - id: salatgurke
+    name: Salatgurke
+    kategorie: gemuese
+    lager_artikel: null
+  - id: gruene_sosse_kraeuter
+    name: Kräuter für Grüne Soße
+    kategorie: gemuese
+    lager_artikel: null
+  # Fertiggerichte, Teig und Brot
+  - id: lasagne
+    name: Lasagne (fertig)
+    kategorie: fertig
+    lager_artikel: null
+  - id: broetchen
+    name: Brötchen, Baguette (zum Aufbacken)
+    kategorie: fertig
+    lager_artikel: null
+  - id: flammkuchen
+    name: Flammkuchen (TK)
+    kategorie: fertig
+    lager_artikel: null
+  - id: blechpizza
+    name: Blechpizza (TK)
+    kategorie: fertig
+    lager_artikel: null
+  # Soßen und Vorrat
+  - id: sosse_dunkel
+    name: Dunkle Soße (Fond oder Instant)
+    kategorie: vorrat
     lager_artikel: null

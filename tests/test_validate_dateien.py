@@ -242,3 +242,46 @@ def test_schema_error_skips_reference_checks(daten, lade, schreibe):
     zu_datei = [m for m in validate(daten) if m.startswith(f"{KART}:")]
     assert len(zu_datei) == 1
     assert "zutaten – falscher Typ" in zu_datei[0]
+
+
+# Obergrenze für Mengen und Kapazitäten: .inf muss abgelehnt werden
+
+
+def test_menge_pro_person_infinite_is_rejected(daten, lade, schreibe):
+    _aendere(
+        daten,
+        lade,
+        schreibe,
+        KART,
+        lambda d: d["zutaten"][0].update(menge_pro_person=float("inf")),
+    )
+
+    treffer = [m for m in validate(daten) if m.startswith(f"{KART}:")]
+    assert treffer == [
+        f"{KART}: zutaten[1].menge_pro_person – Wert (inf) muss höchstens 100000 sein"
+    ]
+
+
+def test_kapazitaet_infinite_is_rejected(daten, lade, schreibe):
+    _aendere(
+        daten,
+        lade,
+        schreibe,
+        KART,
+        lambda d: d["behaelter"].update(kapazitaet=float("inf")),
+    )
+
+    treffer = [m for m in validate(daten) if m.startswith(f"{KART}:")]
+    assert treffer == [
+        f"{KART}: behaelter.kapazitaet – Wert (inf) muss höchstens 100000 sein"
+    ]
+
+
+def test_menge_and_kapazitaet_at_maximum_allowed(daten, lade, schreibe):
+    def setzen(d):
+        d["zutaten"][0]["menge_pro_person"] = 100000
+        d["behaelter"]["kapazitaet"] = 100000
+
+    _aendere(daten, lade, schreibe, KART, setzen)
+
+    assert validate(daten) == []

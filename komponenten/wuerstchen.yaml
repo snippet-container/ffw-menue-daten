@@ -1,0 +1,18 @@
+# Dampf mit niedrigerer Temperatur
+id: wuerstchen
+name: Wiener, Bockwurst, Weißwurst
+rolle: hauptgericht
+zutaten:
+  - zutat: wuerstchen
+    menge_pro_person: 2       # TODO prüfen
+    einheit: stueck
+garklima:
+  betriebsart: dampf
+  temperatur: [75, 80]
+garzeit: [15, 20]
+behaelter:
+  art: gn65_gelocht
+  kapazitaet: 40              # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - "platzen nicht; nicht mit den 100-°C-Beilagen zusammen: nach den Beilagen Klima auf 75 °C stellen, Beilagen abgedeckt warmhalten"

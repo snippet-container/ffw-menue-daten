@@ -1,0 +1,19 @@
+# Kombi, Hauptgericht
+id: rouladen
+name: Rinderrouladen
+rolle: hauptgericht
+zutaten:
+  - zutat: rinderrouladen
+    menge_pro_person: 250
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [140, 150]
+garzeit: [150, 210]
+behaelter:
+  art: gn100
+  kapazitaet: 2500            # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+vorgaren_moeglich: true
+hinweise:
+  - in Soße, abgedeckt

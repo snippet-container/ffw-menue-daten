@@ -1,0 +1,18 @@
+# Dampf 100 °C
+id: kartoffelkloesse
+name: Kartoffelklöße
+rolle: beilage
+zutaten:
+  - zutat: kartoffelkloesse
+    menge_pro_person: 2       # TODO prüfen
+    einheit: stueck
+garklima:
+  betriebsart: dampf
+  temperatur: [100, 100]
+garzeit: [20, 25]
+behaelter:
+  art: gn65_gelocht
+  kapazitaet: 20              # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - aus Fertigteig; Behälter fetten, nicht zu eng legen

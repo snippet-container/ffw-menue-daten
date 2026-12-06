@@ -1,0 +1,29 @@
+# Kombi, Hauptgericht
+id: gulasch
+name: Gulasch
+rolle: hauptgericht
+zutaten:
+  - zutat: gulaschfleisch
+    menge_pro_person: 250
+    einheit: g
+  - zutat: zwiebeln
+    menge_pro_person: 100     # TODO prüfen
+    einheit: g
+phasen:
+  - name: Anbraten
+    garklima: {betriebsart: heissluft, temperatur: [230, 230]}
+    garzeit: [15, 20]         # TODO prüfen
+  - name: Schmoren
+    garklima: {betriebsart: kombi, temperatur: [140, 150]}
+    garzeit: [120, 150]
+behaelter:
+  art: gn100
+  kapazitaet: 2500            # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+vorgaren_moeglich: true
+regenerieren:
+  temperatur: [130, 130]
+  zeit: [30, 40]
+passt_zu: [spaetzle, nudeln, gurkensalat]
+hinweise:
+  - abgedeckt

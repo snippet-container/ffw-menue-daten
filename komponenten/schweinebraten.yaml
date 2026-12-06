@@ -1,0 +1,22 @@
+# Kombi, Hauptgericht
+id: schweinebraten
+name: Schweinebraten
+rolle: hauptgericht
+zutaten:
+  - zutat: schweinenacken
+    menge_pro_person: 250
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [150, 160]
+garzeit: [90, 120]
+behaelter:
+  art: rost
+  kapazitaet: 2500            # TODO prüfen
+tropft: true
+kerntemperatur: 75
+ruhezeit: 20                  # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+vorgaren_moeglich: true
+hinweise:
+  - Nacken, Stücke 1,5–2 kg; Tropfschale darunter

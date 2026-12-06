@@ -1,0 +1,19 @@
+# Kombi, Hauptgericht
+id: frikadellen
+name: Frikadellen
+rolle: hauptgericht
+zutaten:
+  - zutat: hackfleisch
+    menge_pro_person: 200
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [180, 180]
+garzeit: [15, 18]
+behaelter:
+  art: blech
+  kapazitaet: 2000            # TODO prüfen
+kerntemperatur: 72
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - Grillblech fetten

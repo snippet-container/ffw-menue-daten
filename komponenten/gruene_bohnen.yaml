@@ -1,0 +1,16 @@
+# Dampf 100 °C
+id: gruene_bohnen
+name: Grüne Bohnen
+rolle: gemuese
+zutaten:
+  - zutat: gruene_bohnen
+    menge_pro_person: 150
+    einheit: g
+garklima:
+  betriebsart: dampf
+  temperatur: [100, 100]
+garzeit: [10, 14]
+behaelter:
+  art: gn65_gelocht
+  kapazitaet: 2000            # TODO prüfen
+warmhaltbar: true             # TODO prüfen

@@ -19,7 +19,7 @@
         "required": ["zutat", "menge_pro_person", "einheit"],
         "properties": {
           "zutat": {"$ref": "#/$defs/id"},
-          "menge_pro_person": {"type": "number", "exclusiveMinimum": 0},
+          "menge_pro_person": {"type": "number", "exclusiveMinimum": 0, "maximum": 100000},
           "einheit": {"enum": ["g", "ml", "stueck"]}
         }
       }
@@ -47,7 +47,7 @@
       "required": ["art", "kapazitaet"],
       "properties": {
         "art": {"$ref": "#/$defs/id"},
-        "kapazitaet": {"type": "number", "exclusiveMinimum": 0}
+        "kapazitaet": {"type": "number", "exclusiveMinimum": 0, "maximum": 100000}
       }
     },
     "tropft": {"type": "boolean", "default": false},

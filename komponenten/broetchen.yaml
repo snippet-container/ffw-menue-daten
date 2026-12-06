@@ -1,0 +1,18 @@
+# Heißluft
+id: broetchen
+name: Brötchen, Baguette
+rolle: extra
+zutaten:
+  - zutat: broetchen
+    menge_pro_person: 2       # TODO prüfen
+    einheit: stueck
+garklima:
+  betriebsart: heissluft
+  temperatur: [180, 200]
+garzeit: [4, 8]
+behaelter:
+  art: rost
+  kapazitaet: 20              # TODO prüfen
+warmhaltbar: false            # TODO prüfen
+hinweise:
+  - aufbacken; zuletzt rein

@@ -1,0 +1,20 @@
+# Dampf 100 °C
+id: kasseler
+name: Kasseler
+rolle: hauptgericht
+zutaten:
+  - zutat: kasseler
+    menge_pro_person: 200
+    einheit: g
+garklima:
+  betriebsart: dampf
+  temperatur: [100, 100]
+garzeit: [12, 15]
+behaelter:
+  art: gn65_gelocht
+  kapazitaet: 3000            # TODO prüfen
+tropft: true                  # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+passt_zu: [sauerkraut, kartoffelpueree]
+hinweise:
+  - gegarte Scheiben, nur erwärmen

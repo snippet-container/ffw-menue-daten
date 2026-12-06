@@ -1,0 +1,18 @@
+# Zusätzliche einfache Komponente
+id: spiegelei
+name: Spiegelei
+rolle: extra
+zutaten:
+  - zutat: eier
+    menge_pro_person: 1       # TODO prüfen
+    einheit: stueck
+garklima:
+  betriebsart: kombi
+  temperatur: [180, 180]
+garzeit: [6, 8]
+behaelter:
+  art: blech
+  kapazitaet: 12              # TODO prüfen
+warmhaltbar: false            # TODO prüfen
+hinweise:
+  - gefettetes Blech oder Spiegeleiformen

@@ -1,0 +1,18 @@
+# Dampf 100 °C
+id: semmelknoedel
+name: Semmelknödel
+rolle: beilage
+zutaten:
+  - zutat: semmelknoedel
+    menge_pro_person: 2       # TODO prüfen
+    einheit: stueck
+garklima:
+  betriebsart: dampf
+  temperatur: [100, 100]
+garzeit: [18, 22]
+behaelter:
+  art: gn65_gelocht
+  kapazitaet: 20              # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - Behälter fetten

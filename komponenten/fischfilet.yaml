@@ -1,0 +1,18 @@
+# Dampf mit niedrigerer Temperatur
+id: fischfilet
+name: Fischfilet
+rolle: hauptgericht
+zutaten:
+  - zutat: fischfilet
+    menge_pro_person: 200     # TODO prüfen
+    einheit: g
+garklima:
+  betriebsart: dampf
+  temperatur: [85, 85]
+garzeit: [8, 12]
+behaelter:
+  art: gn65_gelocht           # TODO prüfen
+  kapazitaet: 2000            # TODO prüfen
+warmhaltbar: false            # TODO prüfen
+hinweise:
+  - Lachs oder Seelachs

@@ -1,0 +1,25 @@
+# Kombi, Beilage
+id: kartoffelgratin
+name: Kartoffelgratin
+rolle: beilage
+zutaten:
+  - zutat: kartoffeln
+    menge_pro_person: 300
+    einheit: g
+  - zutat: sahne
+    menge_pro_person: 100     # TODO prüfen
+    einheit: ml
+  - zutat: reibekaese
+    menge_pro_person: 30      # TODO prüfen
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [150, 160]
+garzeit: [45, 60]
+behaelter:
+  art: gn65
+  kapazitaet: 3000            # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+passt_zu: [schweinebraten, krustenbraten, hackbraten]
+hinweise:
+  - Behälter fetten
