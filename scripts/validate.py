@@ -124,11 +124,37 @@ def _schema_fehler(datei: str, daten: Any, schema: dict) -> list[str]:
     return meldungen
 
 
+class _EindeutigerLoader(yaml.SafeLoader):
+    """SafeLoader, der doppelte Schlüssel als Fehler meldet."""
+
+    def construct_mapping(self, node, deep=False):
+        gesehen = set()
+        for key_node, _ in node.value:
+            try:
+                key = self.construct_object(key_node, deep=True)
+                doppelt = key in gesehen
+            except (TypeError, yaml.YAMLError):
+                continue  # nicht hashbar o. ä.: soll die Standardbehandlung melden
+            if doppelt:
+                raise yaml.constructor.ConstructorError(
+                    None,
+                    None,
+                    f"Schlüssel „{key}“ ist doppelt",
+                    key_node.start_mark,
+                )
+            gesehen.add(key)
+        return super().construct_mapping(node, deep=deep)
+
+
+def _lade_yaml(text: str) -> Any:
+    return yaml.load(text, Loader=_EindeutigerLoader)
+
+
 def _lies_yaml(root: Path, datei: str) -> tuple[Any, str | None]:
     """Gibt (Inhalt, Fehlermeldung) zurück."""
     pfad = root / datei
     try:
-        return yaml.safe_load(pfad.read_text(encoding="utf-8")), None
+        return _lade_yaml(pfad.read_text(encoding="utf-8")), None
     except yaml.YAMLError as fehler:
         zeile = getattr(getattr(fehler, "problem_mark", None), "line", None)
         problem = getattr(fehler, "problem", None) or "Syntaxfehler"
@@ -403,9 +429,14 @@ def validate(root: Path, schema_dir: Path = SCHEMA_DIR) -> list[str]:
         fehler.append(_meldung("komponenten/", "(Datei)", "Ordner fehlt"))
     else:
         for pfad in sorted(ordner.iterdir()):
-            if pfad.name.startswith(".") or pfad.is_dir():
+            if pfad.name.startswith("."):
                 continue
             datei = f"komponenten/{pfad.name}"
+            if pfad.is_dir():
+                fehler.append(
+                    _meldung(f"{datei}/", "(Datei)", "Unterordner sind nicht erlaubt")
+                )
+                continue
             if pfad.suffix != ".yaml":
                 fehler.append(
                     _meldung(datei, "(Datei)", "Dateiname muss auf .yaml enden")
