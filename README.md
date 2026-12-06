@@ -26,7 +26,7 @@ Der Dateiname einer Komponente ist immer `<id>.yaml`. Kommentare beginnen mit `#
    ergänzen).
 2. Im Repo in den Ordner `komponenten` wechseln, oben rechts **Add file** →
    **Create new file**.
-3. Als Dateiname `<id>.yaml` eingeben, z. B. `frikadellen.yaml`. Die id in der Datei
+3. Als Dateiname `<id>.yaml` eingeben, z. B. `ofenkartoffeln.yaml`. Die id in der Datei
    muss genauso heißen.
 4. Die Vorlage unten einfügen und die Werte anpassen. Nicht benötigte optionale
    Felder dürfen gelöscht werden.
@@ -40,12 +40,12 @@ Der Dateiname einer Komponente ist immer `<id>.yaml`. Kommentare beginnen mit `#
 ### Vorlage (eine Phase)
 
 ```yaml
-id: frikadellen                 # wie der Dateiname, ohne .yaml
-name: Frikadellen
-rolle: hauptgericht             # hauptgericht | beilage | gemuese | sosse | extra
+id: ofenkartoffeln            # wie der Dateiname, ohne .yaml
+name: Ofenkartoffeln
+rolle: beilage                 # hauptgericht | beilage | gemuese | sosse | extra
 zutaten:
-  - zutat: hackfleisch          # id aus zutaten.yaml
-    menge_pro_person: 150
+  - zutat: kartoffeln             # id aus zutaten.yaml
+    menge_pro_person: 200
     einheit: g                  # g | ml | stueck
 garklima:
   betriebsart: kombi            # dampf | kombi | heissluft
@@ -54,7 +54,7 @@ garklima:
 garzeit: [20, 25]               # Minuten, von–bis
 behaelter:
   art: blech                    # Behälterart aus geraet.yaml
-  kapazitaet: 3000              # Menge je Behälter, in der Einheit der ersten Zutat
+  kapazitaet: 3000              # Menge je Behälter, in der Einheit der Hauptzutat (die erste Zutat)
 tropft: false                   # tropft die Komponente (Tropfschale darunter)?
 kerntemperatur: null            # °C, optional
 ruhezeit: 0                     # Minuten
@@ -63,7 +63,7 @@ vorgaren_moeglich: false
 regenerieren: null              # optional: {temperatur: [120, 130], zeit: [30, 40]}
 passt_zu: []                    # optional: ids von Komponenten, die gut dazu passen
 hinweise:                       # optional
-  - Hackmasse zu Bällchen formen
+  - Kartoffeln in Spalten schneiden und würzen
 ```
 
 ### Was bedeuten die Felder?
@@ -78,7 +78,7 @@ hinweise:                       # optional
 | `garzeit` | Form 1 | `[von, bis]` in Minuten |
 | `phasen` | Form 2 | Liste mit mindestens zwei Phasen `{name, garklima, garzeit}` |
 | `ohne_kombidaempfer` | Form 3 | `true`, wenn die Komponente nicht im Kombidämpfer zubereitet wird |
-| `behaelter` | Form 1 und 2 | `art` (Behälterart aus `geraet.yaml`), `kapazitaet` (Zahl größer 0, in der Einheit der Hauptzutat je Behälter) |
+| `behaelter` | Form 1 und 2 | `art` (Behälterart aus `geraet.yaml`), `kapazitaet` (Zahl größer 0, in der Einheit der Hauptzutat (die erste Zutat in `zutaten`) je Behälter) |
 | `tropft` | nein | `true`/`false`, Standard `false` |
 | `kerntemperatur` | nein | ganze Zahl 0–100 in °C oder `null`, Standard `null` |
 | `ruhezeit` | nein | Minuten, Standard `0` |
@@ -144,9 +144,12 @@ hinweise:
 
 ## Was passiert bei einem Fehler?
 
-- Die Prüfung („validate“) wird rot: im Pull Request als rotes Kreuz, sonst im Reiter
+- Die Prüfung wird rot: im Pull Request als rotes Kreuz, sonst im Reiter
   **Actions**. Dort den fehlgeschlagenen Lauf öffnen und den Schritt
   „Prüfung (make check)“ aufklappen.
+- `scripts/check.sh` führt immer alle Schritte aus (zuerst die Prüfung der Daten,
+  dann ruff und die Tests). Die Meldungen der Datenprüfung stehen deshalb vollständig
+  am Anfang des Logs, auch wenn danach noch andere Schritte fehlschlagen.
 - Jeder Fehler steht in einer eigenen Zeile im Format `datei: feld – text`, z. B.
   `komponenten/gulasch.yaml: garzeit – „von“ (150) ist größer als „bis“ (120)`.
   Listenplätze werden ab 1 gezählt: `zutaten[1]` ist die erste Zutat der Liste.
