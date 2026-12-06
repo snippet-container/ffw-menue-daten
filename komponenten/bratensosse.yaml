@@ -1,0 +1,12 @@
+# Zusätzliche einfache Komponente
+id: bratensosse
+name: Bratensoße
+rolle: sosse
+zutaten:
+  - zutat: sosse_dunkel
+    menge_pro_person: 125
+    einheit: ml
+ohne_kombidaempfer: true
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - aus dem Bratensatz ziehen, mit Fond auffüllen, auf dem Herd

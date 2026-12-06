@@ -1,0 +1,18 @@
+# Heißluft
+id: cordon_bleu
+name: Cordon bleu
+rolle: hauptgericht
+zutaten:
+  - zutat: cordon_bleu
+    menge_pro_person: 1       # TODO prüfen
+    einheit: stueck
+garklima:
+  betriebsart: heissluft
+  temperatur: [200, 200]
+garzeit: [15, 20]
+behaelter:
+  art: blech
+  kapazitaet: 4               # TODO prüfen
+warmhaltbar: false
+hinweise:
+  - Blech ölen

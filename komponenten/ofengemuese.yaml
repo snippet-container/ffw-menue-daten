@@ -1,0 +1,19 @@
+# Kombi, Beilage
+id: ofengemuese
+name: Ofengemüse
+rolle: gemuese
+zutaten:
+  - zutat: ofengemuese
+    menge_pro_person: 150
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [180, 200]
+garzeit: [15, 25]
+behaelter:
+  art: blech
+  kapazitaet: 2000            # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+passt_zu: [haehnchenkeulen, frikadellen]
+hinweise:
+  - Paprika, Zucchini, Zwiebel

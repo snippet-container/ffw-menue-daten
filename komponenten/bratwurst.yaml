@@ -1,0 +1,19 @@
+# Heißluft
+id: bratwurst
+name: Bratwurst
+rolle: hauptgericht
+zutaten:
+  - zutat: bratwurst
+    menge_pro_person: 2       # TODO prüfen
+    einheit: stueck
+garklima:
+  betriebsart: heissluft
+  temperatur: [220, 230]
+garzeit: [10, 15]
+behaelter:
+  art: rost
+  kapazitaet: 12              # TODO prüfen
+tropft: true                  # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - Bräune gut, Holzkohlearoma fehlt

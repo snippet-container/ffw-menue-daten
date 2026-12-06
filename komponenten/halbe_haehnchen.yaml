@@ -1,0 +1,20 @@
+# Kombi, Hauptgericht
+id: halbe_haehnchen
+name: Halbe Hähnchen
+rolle: hauptgericht
+zutaten:
+  - zutat: haehnchen
+    menge_pro_person: 300
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [200, 200]
+garzeit: [40, 50]
+behaelter:
+  art: rost
+  kapazitaet: 2500            # TODO prüfen
+tropft: true
+kerntemperatur: 85
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - Rost oder Hähnchenspieße

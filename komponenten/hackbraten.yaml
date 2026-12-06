@@ -1,0 +1,19 @@
+# Kombi, Hauptgericht
+id: hackbraten
+name: Hackbraten
+rolle: hauptgericht
+zutaten:
+  - zutat: hackfleisch
+    menge_pro_person: 200
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [160, 160]
+garzeit: [50, 70]
+behaelter:
+  art: gn65
+  kapazitaet: 3000            # TODO prüfen
+kerntemperatur: 72
+ruhezeit: 10                  # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+passt_zu: [kartoffelpueree, erbsen_moehren_butter]

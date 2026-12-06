@@ -1,0 +1,18 @@
+# Dampf 100 °C
+id: salzkartoffeln
+name: Salzkartoffeln
+rolle: beilage
+zutaten:
+  - zutat: kartoffeln
+    menge_pro_person: 300
+    einheit: g
+garklima:
+  betriebsart: dampf
+  temperatur: [100, 100]
+garzeit: [25, 35]
+behaelter:
+  art: gn65_gelocht
+  kapazitaet: 3000
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - geviertelt; auch Basis für Püree

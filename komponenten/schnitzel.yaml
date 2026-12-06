@@ -1,0 +1,20 @@
+# Heißluft
+id: schnitzel
+name: Schnitzel
+rolle: hauptgericht
+zutaten:
+  - zutat: schnitzel
+    menge_pro_person: 1       # TODO prüfen
+    einheit: stueck
+garklima:
+  betriebsart: heissluft
+  temperatur: [200, 220]
+garzeit: [10, 14]
+behaelter:
+  art: blech
+  kapazitaet: 4               # TODO prüfen
+tropft: false                 # TODO prüfen
+warmhaltbar: false
+passt_zu: [pommes, jaegersosse]
+hinweise:
+  - paniert, roh; beidseitig ölen (aufsprühen oder pinseln)

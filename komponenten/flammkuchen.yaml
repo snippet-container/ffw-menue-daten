@@ -1,0 +1,18 @@
+# Heißluft
+id: flammkuchen
+name: Flammkuchen
+rolle: hauptgericht
+zutaten:
+  - zutat: flammkuchen
+    menge_pro_person: 0.5     # TODO prüfen
+    einheit: stueck
+garklima:
+  betriebsart: heissluft
+  temperatur: [230, 250]
+garzeit: [6, 10]
+behaelter:
+  art: blech
+  kapazitaet: 1               # TODO prüfen
+warmhaltbar: false            # TODO prüfen
+hinweise:
+  - Blech fetten

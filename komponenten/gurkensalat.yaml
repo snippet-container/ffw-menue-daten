@@ -1,0 +1,12 @@
+# Zusätzliche einfache Komponente
+id: gurkensalat
+name: Gurkensalat
+rolle: gemuese
+zutaten:
+  - zutat: salatgurke
+    menge_pro_person: 100     # TODO prüfen
+    einheit: g
+ohne_kombidaempfer: true
+warmhaltbar: false            # TODO prüfen
+hinweise:
+  - kalt servieren

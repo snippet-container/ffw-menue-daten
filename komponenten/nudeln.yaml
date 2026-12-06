@@ -1,0 +1,12 @@
+# Zusätzliche einfache Komponente
+id: nudeln
+name: Nudeln
+rolle: beilage
+zutaten:
+  - zutat: nudeln
+    menge_pro_person: 120
+    einheit: g
+ohne_kombidaempfer: true
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - klassisch im Topf kochen

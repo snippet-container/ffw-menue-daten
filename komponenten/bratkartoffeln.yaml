@@ -1,0 +1,25 @@
+# Kombi, Beilage
+id: bratkartoffeln
+name: Bratkartoffeln
+rolle: beilage
+zutaten:
+  - zutat: kartoffeln
+    menge_pro_person: 300
+    einheit: g
+  - zutat: speck
+    menge_pro_person: 30      # TODO prüfen
+    einheit: g
+  - zutat: zwiebeln
+    menge_pro_person: 30      # TODO prüfen
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [180, 180]
+garzeit: [20, 30]
+behaelter:
+  art: gn65
+  kapazitaet: 3000            # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+passt_zu: [leberkaese, frikadellen]
+hinweise:
+  - aus Pellkartoffeln vom Vortag, mit Speck und Zwiebeln; Behälter fetten, einmal wenden

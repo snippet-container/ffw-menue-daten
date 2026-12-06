@@ -1,9 +1,10 @@
+# Kombi, Hauptgericht
 id: haehnchenkeulen
 name: Hähnchenkeulen
 rolle: hauptgericht
 zutaten:
   - zutat: haehnchenkeulen
-    menge_pro_person: 300     # TODO prüfen
+    menge_pro_person: 300
     einheit: g
 garklima:
   betriebsart: kombi
@@ -11,8 +12,10 @@ garklima:
 garzeit: [35, 45]
 behaelter:
   art: rost
-  kapazitaet: 2500            # TODO prüfen: Gramm je Rost
+  kapazitaet: 2500            # TODO prüfen
 tropft: true
 kerntemperatur: 85
-warmhaltbar: true
-passt_zu: [rosmarinkartoffeln]
+warmhaltbar: true             # TODO prüfen
+passt_zu: [rosmarinkartoffeln, ofengemuese, kraeuterquark]
+hinweise:
+  - Rost oder Grillblech, Tropfschale darunter

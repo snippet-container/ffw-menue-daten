@@ -1,0 +1,24 @@
+# Zusätzliche einfache Komponente
+id: kartoffelpueree
+name: Kartoffelpüree
+rolle: beilage
+zutaten:
+  - zutat: kartoffeln
+    menge_pro_person: 300
+    einheit: g
+  - zutat: milch
+    menge_pro_person: 50      # TODO prüfen
+    einheit: ml
+  - zutat: butter
+    menge_pro_person: 15      # TODO prüfen
+    einheit: g
+garklima:
+  betriebsart: dampf
+  temperatur: [100, 100]
+garzeit: [25, 35]
+behaelter:
+  art: gn65_gelocht
+  kapazitaet: 3000
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - Salzkartoffeln garen, dann mit warmer Milch und Butter stampfen; abgedeckt warmhalten

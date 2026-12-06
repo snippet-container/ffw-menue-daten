@@ -1,0 +1,15 @@
+# Zusätzliche einfache Komponente
+id: gruene_sosse
+name: Grüne Soße
+rolle: sosse
+zutaten:
+  - zutat: gruene_sosse_kraeuter
+    menge_pro_person: 50      # TODO prüfen
+    einheit: g
+  - zutat: schmand
+    menge_pro_person: 100     # TODO prüfen
+    einheit: g
+ohne_kombidaempfer: true
+warmhaltbar: false            # TODO prüfen
+hinweise:
+  - kalt servieren

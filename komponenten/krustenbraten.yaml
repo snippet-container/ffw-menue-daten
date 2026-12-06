@@ -1,0 +1,26 @@
+# Kombi, Hauptgericht
+id: krustenbraten
+name: Krustenbraten
+rolle: hauptgericht
+zutaten:
+  - zutat: schweinebauch
+    menge_pro_person: 250
+    einheit: g
+phasen:
+  - name: Garen
+    garklima: {betriebsart: kombi, temperatur: [160, 160]}
+    garzeit: [120, 150]
+  - name: Kruste
+    garklima: {betriebsart: heissluft, temperatur: [230, 230]}
+    garzeit: [15, 20]
+behaelter:
+  art: rost
+  kapazitaet: 2500            # TODO prüfen
+tropft: true                  # TODO prüfen
+kerntemperatur: 75
+ruhezeit: 30                  # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+vorgaren_moeglich: false      # TODO prüfen
+passt_zu: [kartoffelkloesse, rotkohl, bratensosse]
+hinweise:
+  - Garen bis ca. 70 °C Kerntemperatur, dann Kruste; locker abgedeckt ruhen lassen, aus dem Bratensatz die Soße ziehen

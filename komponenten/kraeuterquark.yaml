@@ -1,0 +1,12 @@
+# Zusätzliche einfache Komponente
+id: kraeuterquark
+name: Kräuterquark
+rolle: sosse
+zutaten:
+  - zutat: quark
+    menge_pro_person: 50      # TODO prüfen
+    einheit: g
+ohne_kombidaempfer: true
+warmhaltbar: false            # TODO prüfen
+hinweise:
+  - Kräuter unterrühren, kalt stellen

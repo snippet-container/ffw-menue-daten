@@ -1,0 +1,18 @@
+# Heißluft
+id: kartoffelwedges
+name: Kartoffelwedges
+rolle: beilage
+zutaten:
+  - zutat: kartoffelwedges
+    menge_pro_person: 200     # TODO prüfen
+    einheit: g
+garklima:
+  betriebsart: heissluft
+  temperatur: [220, 220]
+garzeit: [12, 18]
+behaelter:
+  art: korb
+  kapazitaet: 1000            # TODO prüfen
+warmhaltbar: false
+hinweise:
+  - TK

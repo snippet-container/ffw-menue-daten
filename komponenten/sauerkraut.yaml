@@ -1,0 +1,18 @@
+# Dampf 100 °C
+id: sauerkraut
+name: Sauerkraut
+rolle: gemuese
+zutaten:
+  - zutat: sauerkraut
+    menge_pro_person: 150
+    einheit: g
+garklima:
+  betriebsart: dampf
+  temperatur: [100, 100]
+garzeit: [20, 30]
+behaelter:
+  art: gn65
+  kapazitaet: 3000            # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - mit etwas Flüssigkeit

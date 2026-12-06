@@ -1,0 +1,21 @@
+# Zusätzliche einfache Komponente
+id: jaegersosse
+name: Jägersoße
+rolle: sosse
+zutaten:
+  - zutat: sosse_dunkel
+    menge_pro_person: 125
+    einheit: ml
+  - zutat: champignons
+    menge_pro_person: 30      # TODO prüfen
+    einheit: g
+garklima:
+  betriebsart: dampf
+  temperatur: [100, 100]      # TODO prüfen
+garzeit: [15, 20]             # TODO prüfen
+behaelter:
+  art: gn100
+  kapazitaet: 5000            # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - abgedeckt erhitzen und warmhalten

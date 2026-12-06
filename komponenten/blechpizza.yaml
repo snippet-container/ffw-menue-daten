@@ -1,0 +1,18 @@
+# Heißluft
+id: blechpizza
+name: Blechpizza
+rolle: hauptgericht
+zutaten:
+  - zutat: blechpizza
+    menge_pro_person: 0.25    # TODO prüfen
+    einheit: stueck
+garklima:
+  betriebsart: heissluft
+  temperatur: [230, 250]
+garzeit: [6, 10]
+behaelter:
+  art: blech
+  kapazitaet: 1               # TODO prüfen
+warmhaltbar: false            # TODO prüfen
+hinweise:
+  - 1 Stück = 1 Blech; Blech fetten

@@ -1,0 +1,18 @@
+# Dampf 100 °C
+id: reis
+name: Reis
+rolle: beilage
+zutaten:
+  - zutat: reis
+    menge_pro_person: 90
+    einheit: g
+garklima:
+  betriebsart: dampf
+  temperatur: [100, 100]
+garzeit: [20, 25]
+behaelter:
+  art: gn65
+  kapazitaet: 1000
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - parboiled; 1 kg Reis + 1,5 l Wasser je GN, salzen

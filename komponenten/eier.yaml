@@ -1,0 +1,19 @@
+# Dampf 100 °C
+id: eier
+name: Eier, hart
+rolle: hauptgericht
+zutaten:
+  - zutat: eier
+    menge_pro_person: 2
+    einheit: stueck
+garklima:
+  betriebsart: dampf
+  temperatur: [100, 100]
+garzeit: [10, 12]
+behaelter:
+  art: gn65_gelocht
+  kapazitaet: 60              # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+passt_zu: [salzkartoffeln, gruene_sosse]
+hinweise:
+  - danach kalt abschrecken

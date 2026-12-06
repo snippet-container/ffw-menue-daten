@@ -1,0 +1,24 @@
+# Kombi, Hauptgericht
+id: nudelauflauf
+name: Nudelauflauf
+rolle: hauptgericht
+zutaten:
+  - zutat: nudeln
+    menge_pro_person: 120
+    einheit: g
+  - zutat: sahne
+    menge_pro_person: 100     # TODO prüfen
+    einheit: ml
+  - zutat: reibekaese
+    menge_pro_person: 40      # TODO prüfen
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [160, 160]
+garzeit: [45, 60]
+behaelter:
+  art: gn65
+  kapazitaet: 1200            # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+hinweise:
+  - Nudeln vorgekocht

@@ -1,0 +1,16 @@
+# Kombi, Hauptgericht
+id: lasagne
+name: Lasagne
+rolle: hauptgericht
+zutaten:
+  - zutat: lasagne
+    menge_pro_person: 350     # TODO prüfen
+    einheit: g
+garklima:
+  betriebsart: kombi
+  temperatur: [160, 160]
+garzeit: [45, 60]
+behaelter:
+  art: gn65
+  kapazitaet: 3500            # TODO prüfen
+warmhaltbar: true             # TODO prüfen

@@ -1,0 +1,17 @@
+# Heißluft
+id: chicken_wings
+name: Chicken Wings
+rolle: hauptgericht
+zutaten:
+  - zutat: chicken_wings
+    menge_pro_person: 300
+    einheit: g
+garklima:
+  betriebsart: heissluft
+  temperatur: [200, 220]
+garzeit: [20, 25]
+behaelter:
+  art: blech
+  kapazitaet: 2000            # TODO prüfen
+kerntemperatur: 85
+warmhaltbar: true             # TODO prüfen

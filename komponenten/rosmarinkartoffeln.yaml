@@ -1,24 +1,19 @@
+# Kombi, Beilage
 id: rosmarinkartoffeln
 name: Rosmarinkartoffeln
 rolle: beilage
 zutaten:
   - zutat: kartoffeln
-    menge_pro_person: 300     # TODO prüfen
+    menge_pro_person: 300
     einheit: g
 garklima:
   betriebsart: kombi
   temperatur: [180, 200]
-  feuchte: null
 garzeit: [25, 35]
 behaelter:
   art: blech
-  kapazitaet: 3000            # TODO prüfen: Gramm je Blech
-tropft: false
-kerntemperatur: null
-ruhezeit: 0
-warmhaltbar: true
-vorgaren_moeglich: false
-regenerieren: null
-passt_zu: [haehnchenkeulen]
+  kapazitaet: 3000            # TODO prüfen
+warmhaltbar: true             # TODO prüfen
+passt_zu: [haehnchenkeulen, frikadellen]
 hinweise:
-  - roh, halbiert, mit Öl und Rosmarin
+  - roh, halbiert, mit Öl und Rosmarin; ohne Rosmarin als Ofenkartoffeln
