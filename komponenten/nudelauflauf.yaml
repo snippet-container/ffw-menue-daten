@@ -21,4 +21,4 @@ behaelter:
   kapazitaet: 1200            # TODO prüfen
 warmhaltbar: true             # TODO prüfen
 hinweise:
-  - Nudeln vorgekocht
+  - Nudeln vorgekocht         # TODO prüfen

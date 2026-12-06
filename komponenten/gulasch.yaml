@@ -11,7 +11,7 @@ zutaten:
     einheit: g
 phasen:
   - name: Anbraten
-    garklima: {betriebsart: heissluft, temperatur: [230, 230]}  # TODO prüfen
+    garklima: {betriebsart: heissluft, temperatur: [230, 230]}
     garzeit: [15, 20]         # TODO prüfen
   - name: Schmoren
     garklima: {betriebsart: kombi, temperatur: [140, 150]}

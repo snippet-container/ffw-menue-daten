@@ -16,7 +16,7 @@ phasen:
 behaelter:
   art: rost
   kapazitaet: 2500            # TODO prüfen
-tropft: true                  # TODO prüfen
+tropft: true
 kerntemperatur: 75
 ruhezeit: 30                  # TODO prüfen
 warmhaltbar: true             # TODO prüfen
