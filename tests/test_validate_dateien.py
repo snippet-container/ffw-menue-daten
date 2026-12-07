@@ -2,6 +2,7 @@
 
 import shutil
 
+import pytest
 from validate import validate
 
 KART = "komponenten/rosmarinkartoffeln.yaml"
@@ -275,6 +276,45 @@ def test_kapazitaet_infinite_is_rejected(daten, lade, schreibe):
     assert treffer == [
         f"{KART}: behaelter.kapazitaet – Wert (inf) muss höchstens 100000 sein"
     ]
+
+
+# Untergrenze für kapazitaet je Einheit der Hauptzutat (erste Zutat)
+
+
+@pytest.mark.parametrize(
+    ("einheit", "kapazitaet", "gemeldet"),
+    [
+        ("g", 99, "Wert (99) muss mindestens 100 sein"),
+        ("ml", 99, "Wert (99) muss mindestens 100 sein"),
+        ("stueck", 0.5, "Wert (0.5) muss mindestens 1 sein"),
+    ],
+)
+def test_kapazitaet_below_minimum_for_unit_is_rejected(
+    daten, lade, schreibe, einheit, kapazitaet, gemeldet
+):
+    def setzen(d):
+        d["zutaten"][0]["einheit"] = einheit
+        d["behaelter"]["kapazitaet"] = kapazitaet
+
+    _aendere(daten, lade, schreibe, KART, setzen)
+
+    treffer = [m for m in validate(daten) if m.startswith(f"{KART}:")]
+    assert treffer == [f"{KART}: behaelter.kapazitaet – {gemeldet}"]
+
+
+@pytest.mark.parametrize(
+    ("einheit", "kapazitaet"), [("g", 100), ("ml", 100), ("stueck", 1)]
+)
+def test_kapazitaet_at_minimum_for_unit_is_allowed(
+    daten, lade, schreibe, einheit, kapazitaet
+):
+    def setzen(d):
+        d["zutaten"][0]["einheit"] = einheit
+        d["behaelter"]["kapazitaet"] = kapazitaet
+
+    _aendere(daten, lade, schreibe, KART, setzen)
+
+    assert validate(daten) == []
 
 
 def test_menge_and_kapazitaet_at_maximum_allowed(daten, lade, schreibe):

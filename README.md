@@ -78,7 +78,7 @@ hinweise:                       # optional
 | `garzeit` | Form 1 | `[von, bis]` in Minuten |
 | `phasen` | Form 2 | Liste mit mindestens zwei Phasen `{name, garklima, garzeit}` |
 | `ohne_kombidaempfer` | Form 3 | `true`, wenn die Komponente nicht im Kombidämpfer zubereitet wird |
-| `behaelter` | Form 1 und 2 | `art` (Behälterart aus `geraet.yaml`), `kapazitaet` (Zahl größer 0, höchstens 100000, in der Einheit der Hauptzutat (die erste Zutat in `zutaten`) je Behälter) |
+| `behaelter` | Form 1 und 2 | `art` (Behälterart aus `geraet.yaml`), `kapazitaet` (Zahl, höchstens 100000, in der Einheit der Hauptzutat (die erste Zutat in `zutaten`) je Behälter; mindestens 100 bei g und ml, mindestens 1 bei Stück – fängt Tippfehler wie 3 statt 3000 ab) |
 | `tropft` | nein | `true`/`false`, Standard `false` |
 | `kerntemperatur` | nein | ganze Zahl 0–100 in °C oder `null`, Standard `null` |
 | `ruhezeit` | nein | Minuten, Standard `0` |
