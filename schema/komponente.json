@@ -111,6 +111,26 @@
       }
     }
   ],
+  "allOf": [
+    {
+      "if": {
+        "required": ["zutaten", "behaelter"],
+        "properties": {"zutaten": {"type": "array", "prefixItems": [
+          {"type": "object", "required": ["einheit"], "properties": {"einheit": {"enum": ["g", "ml"]}}}
+        ]}}
+      },
+      "then": {"properties": {"behaelter": {"properties": {"kapazitaet": {"minimum": 100}}}}}
+    },
+    {
+      "if": {
+        "required": ["zutaten", "behaelter"],
+        "properties": {"zutaten": {"type": "array", "prefixItems": [
+          {"type": "object", "required": ["einheit"], "properties": {"einheit": {"const": "stueck"}}}
+        ]}}
+      },
+      "then": {"properties": {"behaelter": {"properties": {"kapazitaet": {"minimum": 1}}}}}
+    }
+  ],
   "$defs": {
     "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
     "bereich": {
